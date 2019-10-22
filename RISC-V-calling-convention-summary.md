@@ -9,3 +9,5 @@ Up-to 8 scalar parameters are passed via a0-a7 registers.
 Extra parameters starting with eighth one are passed via in-memory stack (referenced by sp register).
 
 Pointers handling does not differ from ordinary scalars.
+
+All structs(even containing single int field) are passed via reference.
